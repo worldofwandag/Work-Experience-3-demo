@@ -1,0 +1,228 @@
+{
+  "home": {
+    "eyebrow": "Growth planning for local businesses",
+    "headline": "Grow your customer base with goals you can actually hit.",
+    "lead": "Calico turns “we need more customers” into a specific, measurable target and a twelve-week plan to reach it. Then it checks in with you every Monday so the plan doesn’t end up in a drawer.",
+    "heroImage": {
+      "src": "/images/hero-weekly-plan.jpg",
+      "alt": "A business owner at her desk with a laptop and an open planner",
+      "width": 1600,
+      "height": 1200
+    },
+    "testimonials": [
+      {
+        "quote": "The Monday check-in kept us honest. We hit our goal two weeks early.",
+        "name": "Priya Nair",
+        "business": "Brightwater Dental"
+      },
+      {
+        "quote": "For the first time we had a plan the front desk could actually run.",
+        "name": "Owen Hart",
+        "business": "Northside Physio"
+      },
+      {
+        "quote": "Small actions every week added up faster than we expected.",
+        "name": "Maya Ellison",
+        "business": "Hollow Oak Yoga"
+      },
+      {
+        "quote": "We stopped guessing where customers came from and started measuring it.",
+        "name": "Leo Marsh",
+        "business": "Kettle & Crumb"
+      }
+    ],
+    "trust": {
+      "text": "140 local businesses plan their growth with Calico",
+      "names": [
+        "Northside Physio",
+        "Hollow Oak Yoga",
+        "Brightwater Dental",
+        "Kettle & Crumb",
+        "Fernhill Vets",
+        "Stitch Lane Tailoring"
+      ]
+    },
+    "featureRows": [
+      {
+        "title": "Goal builder",
+        "text": "Calico looks at your history and at businesses like yours, then suggests a target that stretches you without setting you up to fail. You see exactly how it was calculated and can adjust every assumption.",
+        "linkText": "More about goal setting",
+        "image": {
+          "src": "/images/feature-goal-builder.jpg",
+          "alt": "Growth charts on a laptop and phone beside a cup of tea",
+          "width": 1200,
+          "height": 900
+        }
+      },
+      {
+        "title": "Rapid growth plans",
+        "text": "Your goal becomes a twelve-week plan of small, specific actions. Each one comes with a template, an owner and an expected result, so a busy front desk can run it between appointments.",
+        "linkText": "More about growth plans",
+        "image": {
+          "src": "/images/feature-growth-plan.jpg",
+          "alt": "An open planner showing the weeks ahead",
+          "width": 1200,
+          "height": 900
+        }
+      },
+      {
+        "title": "Monday check-ins",
+        "text": "Every Monday you get one email: where you are, whether you’re on pace, and the actions for this week. It takes five minutes to read and it’s the reason Calico customers actually finish their plans.",
+        "linkText": "More about tracking",
+        "image": {
+          "src": "/images/feature-monday-checkin.jpg",
+          "alt": "Checking a phone over coffee on a Monday morning",
+          "width": 1200,
+          "height": 900
+        }
+      }
+    ],
+    "playbook": {
+      "heading": "Ideas that work for local businesses",
+      "lead": "Short, practical guides from the plans our customers run most often.",
+      "cards": [
+        {
+          "tag": "Reviews",
+          "title": "Turn happy customers into new ones",
+          "text": "A simple review request after the third visit lifted new enquiries by 18% across the clinics that tried it.",
+          "href": "/playbook/get-more-google-reviews",
+          "image": {
+            "src": "/images/playbook-reviews.jpg",
+            "alt": "A customer typing a review on their phone",
+            "width": 1200,
+            "height": 750
+          }
+        },
+        {
+          "tag": "Referrals",
+          "title": "Referral offers people actually use",
+          "text": "Why “give one, get one” beats a discount, and how to ask at the moment customers are happiest.",
+          "href": "/playbook/referral-offers-that-work",
+          "image": {
+            "src": "/images/playbook-referrals.jpg",
+            "alt": "A group class stretching together in a yoga studio",
+            "width": 1200,
+            "height": 750
+          }
+        },
+        {
+          "tag": "Retention",
+          "title": "Win back the customers you already had",
+          "text": "Lapsed customers are the cheapest growth you’ll find. A three-message sequence that brings back one in five.",
+          "href": "/playbook/win-back-lapsed-customers",
+          "image": {
+            "src": "/images/playbook-rebooking.jpg",
+            "alt": "A customer at the front desk booking her next visit",
+            "width": 1200,
+            "height": 750
+          }
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Set your first goal with us. It takes 45 minutes.",
+      "image": {
+        "src": "/images/team-workshop.jpg",
+        "alt": "The Calico Media team planning around a whiteboard",
+        "width": 1600,
+        "height": 609
+      }
+    }
+  },
+  "features": {
+    "headline": "Everything between “we should grow” and actually growing",
+    "lead": "Calico is built for owners who run the business and the front desk. No dashboards to configure, no marketing degree required.",
+    "features": [
+      {
+        "title": "Goal builder",
+        "text": "Suggests a twelve-week target from your own history and from similar businesses nearby.",
+        "points": [
+          "Every assumption is visible",
+          "Adjust the stretch yourself",
+          "Based on businesses like yours"
+        ]
+      },
+      {
+        "title": "Rapid growth plans",
+        "text": "Your goal broken into weekly actions with templates, owners and expected results.",
+        "points": [
+          "Built for small teams",
+          "Actions sized for a busy week",
+          "Templates for every action"
+        ]
+      },
+      {
+        "title": "Monday check-ins",
+        "text": "One five-minute email each week with progress, pace and this week’s actions.",
+        "points": [
+          "Sent every Monday",
+          "One number to watch",
+          "This week’s actions, nothing else"
+        ]
+      },
+      {
+        "title": "Growth Playbook",
+        "text": "Two hundred practical guides from the plans our customers run most often.",
+        "points": [
+          "Reviews, referrals and retention",
+          "Written for local businesses",
+          "New guides every month"
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "headline": "Simple plans. No contract.",
+    "lead": "Every plan includes a goal-setting session with a Calico growth specialist. Pay monthly and cancel whenever you like.",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": 49,
+        "description": "For owner-run businesses setting their first growth goal.",
+        "features": [
+          "One active goal",
+          "Twelve-week growth plan",
+          "Monday check-in email",
+          "Email support"
+        ]
+      },
+      {
+        "name": "Growth",
+        "price": 129,
+        "description": "For teams of up to ten running a plan together.",
+        "features": [
+          "Three active goals",
+          "Full action library",
+          "Local benchmarks",
+          "Team view for up to 10 staff"
+        ],
+        "featured": true
+      },
+      {
+        "name": "Multi-site",
+        "price": 249,
+        "description": "For businesses with more than one location.",
+        "features": [
+          "Unlimited goals",
+          "Goals per location",
+          "Location comparison reports",
+          "Named growth specialist"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is there a free trial?",
+        "answer": "Instead of a trial we run a free 45-minute goal-setting session. You leave with a real goal and a draft plan, whether or not you sign up."
+      },
+      {
+        "question": "Can I change plans later?",
+        "answer": "Yes. Upgrade or downgrade from your account settings and we’ll adjust your next invoice."
+      },
+      {
+        "question": "Do you offer discounts for charities?",
+        "answer": "Registered charities and community interest companies get 30% off any plan."
+      }
+    ]
+  }
+}

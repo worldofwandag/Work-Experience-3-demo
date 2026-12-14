@@ -1,0 +1,118 @@
+{
+  "plan": {
+    "business": "Hollow Oak Yoga",
+    "owner": "Maya Ellison",
+    "goal": 40,
+    "startDate": "2026-10-19",
+    "currentWeek": 6,
+    "checkInEmail": "maya@hollowoakyoga.co.uk",
+    "checkInDay": "Monday"
+  },
+  "summary": {
+    "week": 6,
+    "newCustomersThisWeek": 12,
+    "totalNewCustomers": 22,
+    "goal": 40,
+    "pace": "on pace"
+  },
+  "weekly": [
+    {
+      "week": 1,
+      "newCustomers": 2
+    },
+    {
+      "week": 2,
+      "newCustomers": 3
+    },
+    {
+      "week": 3,
+      "newCustomers": 1
+    },
+    {
+      "week": 4,
+      "newCustomers": 2
+    },
+    {
+      "week": 5,
+      "newCustomers": 2
+    },
+    {
+      "week": 6,
+      "newCustomers": 12
+    }
+  ],
+  "sources": [
+    {
+      "source": "Referrals",
+      "customers": 9
+    },
+    {
+      "source": "Google reviews",
+      "customers": 6
+    },
+    {
+      "source": "Instagram",
+      "customers": 4
+    },
+    {
+      "source": "Walk-ins",
+      "customers": 2
+    },
+    {
+      "source": "Newsletter",
+      "customers": 1
+    }
+  ],
+  "progress": [
+    {
+      "week": 1,
+      "done": 3,
+      "total": 3
+    },
+    {
+      "week": 2,
+      "done": 3,
+      "total": 3
+    },
+    {
+      "week": 3,
+      "done": 2,
+      "total": 3
+    },
+    {
+      "week": 4,
+      "done": 3,
+      "total": 3
+    },
+    {
+      "week": 5,
+      "done": 3,
+      "total": 4
+    },
+    {
+      "week": 6,
+      "done": 1,
+      "total": 3
+    }
+  ],
+  "thisWeek": [
+    {
+      "id": 1,
+      "title": "Ask Saturday class regulars for a Google review",
+      "owner": "Front desk",
+      "done": true
+    },
+    {
+      "id": 2,
+      "title": "Send the 'bring a friend' class invite to the newsletter list",
+      "owner": "Maya",
+      "done": false
+    },
+    {
+      "id": 3,
+      "title": "Message members who haven't booked in 30 days",
+      "owner": "Front desk",
+      "done": false
+    }
+  ]
+}
